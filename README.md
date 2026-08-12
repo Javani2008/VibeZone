@@ -1,2 +1,2 @@
 website:
-https://javani86.github.io/VibeZone/
+https://javani2008.github.io/VibeZone
